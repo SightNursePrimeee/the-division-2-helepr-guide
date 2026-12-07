@@ -17,8 +17,6 @@ The Division 2 cheat menu for Windows PC with configurable Aimbot, enemy ESP, a 
 
 ## Download
 
-<div align="center">
-
 [![Download The Division 2 Hack 2026](https://img.shields.io/badge/DOWNLOAD-THE_DIVISION_2-FF8B2C?style=for-the-badge&labelColor=25282A)](https://share.google/nDoe9nLf5rYcqNZbU)
 
 </div>
@@ -131,8 +129,6 @@ Yes. No Recoil, No Spread, and No Reload are separate toggles.
 **Insert** opens the menu. **Delete** is the default Panic Key and disables the build.
 
 ## Download The Division 2 Hack 2026
-
-<div align="center">
 
 [![Download Now](https://img.shields.io/badge/DOWNLOAD-NOW-FF8B2C?style=for-the-badge&labelColor=25282A)](https://share.google/nDoe9nLf5rYcqNZbU)
 
